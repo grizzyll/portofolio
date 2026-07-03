@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail - SORTIR.IN: IoT-Integrated Waste Management & Monitoring System</title>
+
+    <!-- Link CSS One Folder Back -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo"><a href="../index.html">Griselda<span class="accent-dot">.</span>dev</a></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <section class="section" style="padding-top: 3rem;">
+        <div class="container">
+            
+            <!-- 1. HEADER -->
+            <div class="detail-header">
+                <a href="../index.html#projects" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <div class="project-title-wrapper">
+                    <h1>SORTIR.IN: IoT Waste Management</h1>
+                    <span class="subtitle">Integrated IoT Waste Sorting, Monitoring & Optimization System</span>
+                </div>
+                <!-- LIVE DEMO BUTTON -->
+                <div style="margin-top: 1.5rem;">
+                    <a href="https://felissel.web.id" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Launch Live Dashboard
+                    </a>
+                </div>
+            </div>
+
+            <!-- 2. BANNER IMAGE -->
+            <div class="detail-banner">
+                <img src="../img/banner sortirin.png" alt="SORTIR.IN 3D Interactive Banner Mockup">
+            </div>
+
+            <!-- 3. META INFO -->
+            <div class="meta-box">
+                <div class="meta-item">
+                    <h4>Role</h4>
+                    <p>Full-Stack Developer & IoT Circuit Designer</p>
+                </div>
+                <div class="meta-item">
+                    <h4>Timeline</h4>
+                    <p>March — June 2026</p>
+                </div>
+                <div class="meta-item">
+                    <h4>Tech & Hardware Stack</h4>
+                    <p>ESP32, Dual Proximity, Laravel, MySQL, VPS</p>
+                </div>
+            </div>
+
+            <!-- 4. STORY CONTAINER -->
+            <div class="story-container">
+                
+                <!-- Challenge Section -->
+                <div class="text-block">
+                    <h3>The Challenge</h3>
+                    <p class="lead-paragraph">
+                        Addressing a critical upstream environmental crisis caused by the unseparated disposal of dry, wet, and metallic waste, which heavily burdens waste management officers during manual segregation.
+                    </p>
+                    <p>
+                        Conventional waste handling methods are not only labor-intensive and time-consuming but also severely downgrade the economic value of recyclable materials due to organic cross-contamination. This project demanded an intelligent infrastructure capable of executing physical automation at the source while providing a centralized data platform to track real-time volume accumulation and weight.
+                    </p>
+                </div>
+
+                <hr class="aesthetic-divider">
+
+                <!-- Solution Section -->
+                <div class="text-block">
+                    <h3>The Solution</h3>
+                    <p>
+                        <b>SORTIR.IN</b> delivers an ecosystem utilizing an IoT-based smart waste bin designed to automatically detect and segregate three distinct categories of waste. This system bridges robust mechanical hardware control with a reliable, intelligent web monitoring dashboard built using <b>Laravel</b> and <b>MySQL</b>, ensuring real-time data logs are securely transmitted from the field to the cloud server via Wi-Fi.
+                    </p>
+                    
+                    <!-- System Logic Sub-section -->
+                    <h4 style="margin-top: 2rem; margin-bottom: 1rem;"><i class="fas fa-cogs"></i> Operational System Logic</h4>
+                    <ul style="padding-left: 1.5rem; line-height: 1.8;">
+                        <li><b>1. Object Inflow:</b> An Ultrasonic sensor detects the presence of arriving waste at the main entry slot (Distance &lt; 5 cm)</li>
+                        <li><b>2. Identification:</b> Dual Proximity sensors operate instantly to classify the physical material characteristics of the waste</li>
+                        <li><b>3. Sorting:</b> A High-torque Servo Motor acts as the mechanical actuator to accurately guide the waste path into its designated compartment</li>
+                        <li><b>4. Data Transmission:</b> A Load Cell sensor + HX711 module weighs the accumulated mass, prompting the ESP32 microcontroller to transmit log metrics to the web dashboard via Wi-Fi</li>
+                    </ul>
+                </div>
+
+                <!-- Features Section -->
+                <div class="features-section">
+                    <h3 class="text-center">Key Deliverables & Features</h3>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="icon-circle"><i class="fas fa-chart-line"></i></div>
+                            <h4>Real-Time Monitoring</h4>
+                            <p>Track live volume capacity and precise accumulated weight second-by-second via a dynamic UI</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-circle"><i class="fas fa-microchip"></i></div>
+                            <h4>Automated Classification</h4>
+                            <p>Instant, hands-free physical separation of wet, dry, and metallic waste utilizing smart dual sensors</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-circle"><i class="fas fa-bell"></i></div>
+                            <h4>Capacity Alerts</h4>
+                            <p>Automated web notifications triggered immediately when any internal compartment approaches maximum capacity .</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-circle"><i class="fas fa-server"></i></div>
+                            <h4>Cloud VPS Deployment</h4>
+                            <p>The centralized database pipelines and core administration features are securely deployed on a Linux VPS hosting environment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Details & Hardware Stack -->
+                <div class="text-block">
+                    <h3>Hardware Specification</h3>
+                    <p>
+                        The electronic circuitry was mapped and integrated using precision components to ensure absolute field data accuracy:
+                    </p>
+                    <ul style="padding-left: 1.5rem; line-height: 1.8; margin-bottom: 2rem;">
+                        <li><b>ESP32:</b> NodeMCU serves as the central processing unit and handles wireless Wi-Fi data packet streaming.</li>
+                        <li><b>Inductive Proximity Sensor:</b> Dedicated sensor engineered to detect specific metallic objects.</li>
+                        <li><b>Capacitive Proximity Sensor:</b> Engineered to identify non-metallic, organic, and dry waste elements.</li>
+                        <li><b>HC-SR04 Ultrasonic Sensor:</b> Measures space depth and reads initial object inflow entries.</li>
+                        <li><b>Load Cell + HX711 Module:</b> Provides a vital sensory weight bridge to track mass storage levels.</li>
+                        <li><b>Servo Motor:</b> Operates as the physical gate mechanism shifting the sorting channels.</li>
+                    </ul>
+
+                    <h3>Prototype Validation & Test Results</h3>
+                    <p style="margin-bottom: 1.5rem;">The prototype device has undergone exhaustive testing and maintains an active deployment status of <b>100% Healthy / Fully Operational</b>:</p>
+
+                    <!-- Validation Table -->
+                    <div style="overflow-x: auto;">
+                        <table style="width: 100%; border-collapse: collapse; margin-bottom: 2rem; background: #ffffff;">
+                            <thead>
+                                <tr style="background-color: #f1f5f9; border-bottom: 2px solid #e2e8f0; text-align: left;">
+                                    <th style="padding: 12px;">System Testing Parameter</th>
+                                    <th style="padding: 12px;">Device Component Condition</th>
+                                    <th style="padding: 12px;">Validation Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-bottom: 1px solid #e2e8f0;">
+                                    <td style="padding: 12px; font-weight: bold;">Ultrasonic Input Function</td>
+                                    <td style="padding: 12px;">Reads waste entering through the primary entry slot (Distance &lt; 5 cm)</td>
+                                    <td style="padding: 12px; color: #10b981; font-weight: bold;"><i class="fas fa-check-circle"></i> Success</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e2e8f0;">
+                                    <td style="padding: 12px; font-weight: bold;">Sorting Function (Dual Proximity)</td>
+                                    <td style="padding: 12px;">Classifies and segregates wet, dry, and metallic material variants</td>
+                                    <td style="padding: 12px; color: #10b981; font-weight: bold;"><i class="fas fa-check-circle"></i> Success</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid #e2e8f0;">
+                                    <td style="padding: 12px; font-weight: bold;">Weight Measurement (Load Cell)</td>
+                                    <td style="padding: 12px;">Weighs the total accumulated mass of waste within the storage compartment</td>
+                                    <td style="padding: 12px; color: #10b981; font-weight: bold;"><i class="fas fa-check-circle"></i> Success</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Impact & Product Benefits</h3>
+                    <p>
+                        Implementing this framework cuts down manual sorting time and operations for municipal facility workers. Furthermore, it keeps neighborhood environments sanitized by reducing foul odor spreading, preventing bacterial cross-contamination, and safeguarding premium dry/metallic materials from organic stains so they maintain peak market value for recycling.
+                    </p>
+                </div>
+
+                <!-- Team Section -->
+                <div class="text-block" style="background: #f8fafc; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; margin-top: 2rem;">
+                    <h4 style="margin-bottom: 1rem;"><i class="fas fa-users"></i> Academic Profile</h4>
+                    <p style="font-size: 0.95rem; margin-bottom: 0.5rem;"><b>Institution:</b> Vocational Education - Universitas Brawijaya</p>
+                    <ul style="padding-left: 1.5rem; font-size: 0.9rem; line-height: 1.6;">
+                        <li>Felisitas Griselda Arindia </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <h2>Ready to transform your brand?</h2>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/felisitas-griselda-95b271218" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/grizzyll" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:grizyyel10@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Felisitas Griselda Arindia</p>
+        </div>
+    </footer>
+
+</body>
+</html>
